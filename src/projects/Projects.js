@@ -2,22 +2,27 @@ import styleContainer from '../common/styles/Container.module.scss';
 import style from './Projects.module.scss';
 import Project from './Project/Project';
 import Title from '../common/components/Title/Title';
+import weatherForecastImage from './../assets/image/weather.jpg';
 import socialNetworkImage from './../assets/image/education.jpg';
-import todoImage from './../assets/image/todo.jpg';
 import projects from '../projects/project.constants';
+import bankingProject from '../assets/image/bankingProject.jpg'
+import helthcareProject from '../assets/image/helthcareProject.jpg'
+import internalProject from '../assets/image/internalProject.jpg'
 
 const Projects = () => {
-  let url = '';
-  const projectsList = projects.map((el, index) => {
-    if (el.projectTitle === 'Todolist') {
-      url = `url(${todoImage})`;
-    }
-    if (el.projectTitle === 'Training Cards') {
-      url = `url(${socialNetworkImage})`;
-    }
+  const imagesMap = {
+    'Banking Project': bankingProject,
+    'Healthcare Project': helthcareProject,
+    'Internal Company Project': internalProject,
+    'Training Cards': socialNetworkImage,
+    'Weather Forecast': weatherForecastImage
+  };
+
+  const projectsList = projects.map((el) => {
     const projectStyle = {
-      backgroundImage: url,
+      backgroundImage: `url(${imagesMap[el.projectTitle] || el.image || ''})`,
     };
+
     return (
       <Project
         key={el.id}
@@ -30,6 +35,7 @@ const Projects = () => {
       />
     );
   });
+
   return (
     <div id='projects' className={style.projectsBlock}>
       <div className={`${styleContainer.container} ${style.projectsContainer}`}>

@@ -1,7 +1,8 @@
 @import '../../common/styles/sass/variables';
 
 .project {
-  margin-top: 5px;
+  margin-top: 10px;
+  margin-bottom: 15px;
   color: $textColor;
   background-color: $bgColor;
   opacity: 0.9;
@@ -10,6 +11,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+
   @media screen and (max-width: 380px) {
     min-width: 303px;
   }
@@ -18,16 +20,18 @@
     position: relative;
     height: 200px;
     width: 350px;
-    /*width: 100%;*/
     display: flex;
+    margin: 10px 0;
     justify-content: center;
     align-items: center;
     background-size: cover;
     background-position: center;
+
     @media screen and (max-width: 453px) {
       height: 160px;
       width: 280px;
     }
+
     @media screen and (max-width: 365px) {
       height: 128px;
       width: 224px;
@@ -45,18 +49,26 @@
     }
   }
 
-  .description {
-    color: $secondaryColor;
-    text-align: center;
-    font-family: 'Rambla', sans-serif;
-    font-size: 15px;
-    line-height: 1.75em;
-    font-weight: 400;
-    margin: 0 5px;
-  }
-  .description:nth-child(2n) {
-    font-size: 12px;
-    color: $primaryColor;
-    margin: 10px;
+  .descriptions_block {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 60%;
+    
+    .description {
+      color: $secondaryColor;
+      text-align: center;
+      font-family: 'Rambla', sans-serif;
+      font-size: 15px;
+      line-height: 1.75em;
+      font-weight: 400;
+      margin: 0 5px;
+    }
+
+    .description:nth-child(2n) {
+      font-size: 12px;
+      color: $primaryColor;
+      margin: 10px;
+    }
   }
 }
