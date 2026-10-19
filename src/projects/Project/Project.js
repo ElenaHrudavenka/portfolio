@@ -8,8 +8,10 @@ const Project = (props) => {
         <Button text={'Look project'} link={props.link} />
       </div>
       <h3>{props.projectTitle}</h3>
-      <span className={style.description}>{props.description}</span>
-      <span className={style.description}>{props.gitHub}</span>
+      <div className={style.descriptions_block}>
+        <span className={style.description}>{props.description}</span>
+        <span className={style.description}>{props.gitHub}</span>
+      </div>
     </div>
   );
 };
