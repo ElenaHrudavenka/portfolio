@@ -1,4 +1,4 @@
-import path_pdf_pl from '../assets/HrudavenkaAlenaCV.pdf'
+import path_pdf_pl from '../assets/AlenaHrudavenkaCV_frontend_developer.pdf'
 
 import style from './CV.module.scss'
 
