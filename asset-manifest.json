@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.f68e5290.css",
-    "main.js": "/portfolio/static/js/main.903be44a.js",
+    "main.js": "/portfolio/static/js/main.667b5d2c.js",
     "static/css/757.c67da711.chunk.css": "/portfolio/static/css/757.c67da711.chunk.css",
     "static/js/757.f20a7a2f.chunk.js": "/portfolio/static/js/757.f20a7a2f.chunk.js",
     "static/css/614.c4746e99.chunk.css": "/portfolio/static/css/614.c4746e99.chunk.css",
@@ -9,13 +9,13 @@
     "static/css/214.d1687bf2.chunk.css": "/portfolio/static/css/214.d1687bf2.chunk.css",
     "static/js/214.189ae4d9.chunk.js": "/portfolio/static/js/214.189ae4d9.chunk.js",
     "static/css/887.2adfd069.chunk.css": "/portfolio/static/css/887.2adfd069.chunk.css",
-    "static/js/887.cd645bd2.chunk.js": "/portfolio/static/js/887.cd645bd2.chunk.js",
+    "static/js/887.6222072d.chunk.js": "/portfolio/static/js/887.6222072d.chunk.js",
     "static/js/437.b2122d34.chunk.js": "/portfolio/static/js/437.b2122d34.chunk.js",
     "static/media/bankingProject.jpg": "/portfolio/static/media/bankingProject.e0ffa2f11dc60c3a1913.jpg",
     "static/media/portfolioPhoto.jpg": "/portfolio/static/media/portfolioPhoto.ac49f53a62b43963db09.jpg",
-    "static/media/HrudavenkaAlenaCV.pdf": "/portfolio/static/media/HrudavenkaAlenaCV.9d16f265967ec2ae5d52.pdf",
     "static/media/internalProject.jpg": "/portfolio/static/media/internalProject.f5d5f2791c562f31a50c.jpg",
     "static/media/helthcareProject.jpg": "/portfolio/static/media/helthcareProject.4070f8d79e739f5d66da.jpg",
+    "static/media/AlenaHrudavenkaCV_frontend_developer.pdf": "/portfolio/static/media/AlenaHrudavenkaCV_frontend_developer.1536913bc7e5e5d3f64c.pdf",
     "static/media/weather.jpg": "/portfolio/static/media/weather.d0329858b89cbbd21dfa.jpg",
     "static/media/education.jpg": "/portfolio/static/media/education.1f5ac1c36c1de2bff275.jpg",
     "static/media/codewars_logo.svg": "/portfolio/static/media/codewars_logo.58a0edddaa8123a33b8f1ba0d4df835d.svg",
@@ -35,7 +35,7 @@
     "index.html": "/portfolio/index.html",
     "static/media/mui_logo.svg": "/portfolio/static/media/mui_logo.6ec42eb177d368c94c2efafab47ffee3.svg",
     "main.f68e5290.css.map": "/portfolio/static/css/main.f68e5290.css.map",
-    "main.903be44a.js.map": "/portfolio/static/js/main.903be44a.js.map",
+    "main.667b5d2c.js.map": "/portfolio/static/js/main.667b5d2c.js.map",
     "757.c67da711.chunk.css.map": "/portfolio/static/css/757.c67da711.chunk.css.map",
     "757.f20a7a2f.chunk.js.map": "/portfolio/static/js/757.f20a7a2f.chunk.js.map",
     "614.c4746e99.chunk.css.map": "/portfolio/static/css/614.c4746e99.chunk.css.map",
@@ -43,11 +43,11 @@
     "214.d1687bf2.chunk.css.map": "/portfolio/static/css/214.d1687bf2.chunk.css.map",
     "214.189ae4d9.chunk.js.map": "/portfolio/static/js/214.189ae4d9.chunk.js.map",
     "887.2adfd069.chunk.css.map": "/portfolio/static/css/887.2adfd069.chunk.css.map",
-    "887.cd645bd2.chunk.js.map": "/portfolio/static/js/887.cd645bd2.chunk.js.map",
+    "887.6222072d.chunk.js.map": "/portfolio/static/js/887.6222072d.chunk.js.map",
     "437.b2122d34.chunk.js.map": "/portfolio/static/js/437.b2122d34.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f68e5290.css",
-    "static/js/main.903be44a.js"
+    "static/js/main.667b5d2c.js"
   ]
 }
